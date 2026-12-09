@@ -1,4 +1,4 @@
-# Mini Webhook
+# Webhook Receiver
 
 A lightweight, event-driven webhook integration built with Python and FastAPI, simulating real-time order notifications between two independent applications.
 
@@ -12,7 +12,7 @@ A lightweight, event-driven webhook integration built with Python and FastAPI, s
 
 ## Overview
 
-Mini Webhook simulates an e-commerce system where newly created orders automatically trigger webhook notifications. The receiving application validates incoming data, verifies authentication, prevents duplicate processing, and returns HTTP acknowledgments.
+Webhook Receiver simulates an e-commerce system where newly created orders automatically trigger webhook notifications. The receiving application validates incoming data, verifies authentication, prevents duplicate processing, and returns HTTP acknowledgments.
 
 ## Features
 
