@@ -1,4 +1,4 @@
-# OrderPulse
+# Mini Webhook
 
 A lightweight, event-driven webhook integration built with Python and FastAPI, simulating real-time order notifications between two independent applications.
 
@@ -12,7 +12,7 @@ A lightweight, event-driven webhook integration built with Python and FastAPI, s
 
 ## Overview
 
-OrderPulse simulates an e-commerce system where newly created orders automatically trigger webhook notifications. The receiving application validates incoming data, verifies authentication, prevents duplicate processing, and returns HTTP acknowledgments.
+Mini Webhook simulates an e-commerce system where newly created orders automatically trigger webhook notifications. The receiving application validates incoming data, verifies authentication, prevents duplicate processing, and returns HTTP acknowledgments.
 
 ## Features
 
@@ -65,7 +65,7 @@ pip install -r requirements.txt
 ### Terminal 1 — Receiver
 
 ```bash
-export WEBHOOK_SECRET="orderpulse-test-secret"
+export WEBHOOK_SECRET="webhook-test-secret"
 uvicorn receiver:app --reload
 ```
 
@@ -73,7 +73,7 @@ uvicorn receiver:app --reload
 
 ```bash
 source .venv/bin/activate
-export WEBHOOK_SECRET="orderpulse-test-secret"
+export WEBHOOK_SECRET="webhook-test-secret"
 python sender.py
 ```
 
